@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>宋詞聲律分析系統 - UI Mockup</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+        }
+        .tab-content {
+            transition: opacity 0.3s ease-in-out;
+        }
+        .tone-yinping { background-color: #FF6B6B; } /* 陰平 */
+        .tone-yangping { background-color: #4ECDC4; } /* 陽平 */
+        .tone-shang { background-color: #45B7D1; } /* 上聲 */
+        .tone-qu { background-color: #96CEB4; }   /* 去聲 */
+        .tone-ru { background-color: #FFEAA7; color: #333; }    /* 入聲 */
+        
+        .char-cell {
+            width: 38px;
+            height: 52px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border-radius: 6px;
+            color: white;
+            font-weight: bold;
+            position: relative;
+            border: 2px solid transparent;
+            transition: transform 0.2s;
+            cursor: pointer;
+        }
+        .char-cell:hover {
+            transform: scale(1.1);
+            z-index: 10;
+        }
+        .char-char {
+            font-size: 20px;
+        }
+        .char-tone {
+            font-size: 10px;
+            background: rgba(0,0,0,0.3);
+            padding: 1px 4px;
+            border-radius: 4px;
+            line-height: 1.2;
+        }
+        .match {
+            border-color: #facc15; /* Tailwind yellow-400 */
+            box-shadow: 0 0 8px #facc15;
+        }
+        .result-item.selected {
+            background-color: #e0f2fe; /* Tailwind sky-100 */
+            border-color: #38bdf8; /* Tailwind sky-500 */
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+        <header class="text-center mb-8">
+            <h1 class="text-3xl md:text-4xl font-bold text-gray-700">宋詞聲律分析系統</h1>
+            <p class="text-gray-500 mt-2">UI Mockup / 設計初稿</p>
+        </header>
+
+        <div class="mb-6 border-b border-gray-200">
+            <nav class="flex space-x-4" aria-label="Tabs">
+                <button onclick="changeTab(event, 'analysis')" class="tab-link active-tab text-blue-600 border-b-2 border-blue-600 py-3 px-4 text-sm font-medium text-center">詞作分析</button>
+                <button onclick="changeTab(event, 'compare')" class="tab-link text-gray-500 hover:text-gray-700 hover:border-gray-300 border-b-2 border-transparent py-3 px-4 text-sm font-medium text-center">相似度比較</button>
+            </nav>
+        </div>
+
+        <main>
+            <!-- 1. Analysis Tab (Search + Analysis) -->
+            <div id="analysis" class="tab-content">
+                <div class="grid lg:grid-cols-12 gap-8">
+                    <!-- Left Column: Search & Results -->
+                    <div class="lg:col-span-4">
+                        <div class="bg-white p-6 rounded-lg shadow-sm">
+                            <h2 class="text-xl font-semibold mb-4">檢索詞作</h2>
+                            <!-- Advanced Search Filters -->
+                            <div class="space-y-4">
+                                <fieldset>
+                                    <legend class="font-medium text-gray-700 mb-2">聲調檢索:</legend>
+                                    <div class="grid grid-cols-2 gap-x-4 gap-y-2">
+                                        <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" class="h-4 w-4 rounded"><span>平聲</span></label>
+                                        <label class="flex items-center space-x-2 cursor-pointer"><input type="checkbox" class="h-4 w-4 rounded"><span>仄聲</span></label>
+                                        <label class="flex items-center space-x-2 cursor-pointer pl-4"><input type="checkbox" class="h-4 w-4 rounded"><span>陰平</span></label>
+                                        <label class="flex items-center space-x-2 cursor-pointer pl-4"><input type="checkbox" class="h-4 w-4 rounded"><span>上聲</span></label>
+                                        <label class="flex items-center space-x-2 cursor-pointer pl-4"><input type="checkbox" class="h-4 w-4 rounded"><span>陽平</span></label>
+                                        <label class="flex items-center space-x-2 cursor-pointer pl-4"><input type="checkbox" class="h-4 w-4 rounded"><span>去聲</span></label>
+                                        <label class="flex items-center space-x-2 cursor-pointer pl-4 col-span-2"><input type="checkbox" class="h-4 w-4 rounded"><span>入聲</span></label>
+                                    </div>
+                                </fieldset>
+                                <div>
+                                    <label for="pattern-search" class="font-medium text-gray-700">格式檢索:</label>
+                                    <input type="text" id="pattern-search" placeholder="例如: 平平平X" class="mt-1 w-full p-2 border border-gray-300 rounded-md">
+                                </div>
+                                <button class="w-full bg-blue-600 text-white font-semibold py-2 px-4 rounded-md hover:bg-blue-700 transition">檢索</button>
+                            </div>
+                            <h3 class="text-lg font-semibold mt-6 mb-2 border-t pt-4">檢索結果</h3>
+                            <div id="results-list" class="space-y-2 max-h-[45vh] overflow-y-auto pr-2">
+                                <!-- Results will be populated by JS -->
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Right Column: Analysis Display -->
+                    <div class="lg:col-span-8">
+                        <div id="analysis-container" class="bg-white p-6 rounded-lg shadow-sm sticky top-8">
+                            <!-- Analysis will be populated by JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Similarity Comparison Tab -->
+            <div id="compare" class="tab-content hidden">
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <h2 class="text-xl font-semibold mb-4">比較詞作</h2>
+                    <div class="flex flex-wrap gap-4 items-end mb-6">
+                        <div class="flex-1 min-w-[200px]"><label for="poem1-select" class="block text-sm font-medium text-gray-700">詞作一</label><select id="poem1-select" class="mt-1 block w-full p-2 border border-gray-300 rounded-md"></select></div>
+                        <div class="text-2xl font-bold text-gray-400 mx-4">VS</div>
+                        <div class="flex-1 min-w-[200px]"><label for="poem2-select" class="block text-sm font-medium text-gray-700">詞作二</label><select id="poem2-select" class="mt-1 block w-full p-2 border border-gray-300 rounded-md"></select></div>
+                        <button id="compare-btn" class="bg-blue-600 text-white font-semibold py-2 px-4 rounded-md hover:bg-blue-700 transition">比較</button>
+                    </div>
+                    <div id="comparison-container" class="mt-8 border-t pt-6">
+                         <!-- Comparison results will be populated by JS -->
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // --- MOCK DATA ---
+        const poems = [
+            {
+                id: 0,
+                title: "玉蝴蝶 (第一首)",
+                author: "柳永",
+                text: "望處雨收雲斷，憑闌悄悄，目送秋光。晚景蕭疏，堪動宋玉悲涼。水風輕、蘋花漸老，月露冷、梧葉飄黃。遣情傷。故人何在，煙水茫茫。",
+                stats: {字數: 99, 句數: 10, 韻數: 5, 韻部: "陽部", 韻句百分比: "50%", 平聲結句: 5, 仄聲結句: 5},
+                sentenceLengthStats: {"3字句": 2, "4字句": 5, "6字句": 2, "7字句":1},
+                structure: "6, 4, 4, 4, 6, 3, 4, 3, 4, 4",
+                chars: [{char:"望",tone:"yangping",tone_zh:"陽"},{char:"處",tone:"shang",tone_zh:"上"},{char:"雨",tone:"shang",tone_zh:"上"},{char:"收",tone:"yinping",tone_zh:"陰"},{char:"雲",tone:"yangping",tone_zh:"陽"},{char:"斷",tone:"shang",tone_zh:"上"},{char:"憑",tone:"yangping",tone_zh:"陽"},{char:"闌",tone:"yangping",tone_zh:"陽"},{char:"悄",tone:"shang",tone_zh:"上"},{char:"悄",tone:"shang",tone_zh:"上"},{char:"目",tone:"ru",tone_zh:"入"},{char:"送",tone:"qu",tone_zh:"去"},{char:"秋",tone:"yinping",tone_zh:"陰"},{char:"光",tone:"yangping",tone_zh:"陽"}]
+            },
+            {
+                id: 1,
+                title: "玉蝴蝶 (第二首)",
+                author: "柳永",
+                text: "漸覺芳郊明媚，夜來膏雨，一灑塵埃。滿目淺桃深杏，露染風裁。銀塘靜、魚鱗簟展，煙岫翠、龜甲屏開。殷晴雷。雲中鼓吹，遊遍蓬萊。",
+                stats: {字數: 99, 句數: 11, 韻數: 6, 韻部: "灰部", 韻句百分比: "54%", 平聲結句: 6, 仄聲結句: 5},
+                sentenceLengthStats: {"2字句": 1, "3字句": 1, "4字句": 5, "5字句": 1, "6字句": 1, "7字句": 2},
+                structure: "6, 4, 4, 4, 6, 3, 4, 3, 4, 3, 4",
+                chars: [{char:"漸",tone:"yangping",tone_zh:"陽"},{char:"覺",tone:"qu",tone_zh:"去"},{char:"芳",tone:"shang",tone_zh:"上"},{char:"郊",tone:"yinping",tone_zh:"陰"},{char:"明",tone:"yangping",tone_zh:"陽"},{char:"媚",tone:"yangping",tone_zh:"陽"},{char:"夜",tone:"yangping",tone_zh:"陽"},{char:"來",tone:"yangping",tone_zh:"陽"},{char:"膏",tone:"yinping",tone_zh:"陰"},{char:"雨",tone:"shang",tone_zh:"上"},{char:"一",tone:"ru",tone_zh:"入"},{char:"灑",tone:"qu",tone_zh:"去"},{char:"塵",tone:"yangping",tone_zh:"陽"},{char:"埃",tone:"yinping",tone_zh:"陰"}]
+            },
+            {
+                id: 2,
+                title: "水調歌頭",
+                author: "蘇軾",
+                text: "明月幾時有？把酒問青天。不知天上宮闕，今夕是何年。我欲乘風歸去，又恐瓊樓玉宇，高處不勝寒。起舞弄清影，何似在人間。",
+                stats: {字數: 88, 句數: 9, 韻數: 5, 韻部: "元部", 韻句百分比: "56%", 平聲結句: 5, 仄聲結句: 4},
+                sentenceLengthStats: {"4字句": 2, "5字句": 5, "6字句": 2},
+                structure: "4, 5, 6, 5, 6, 6, 5, 5, 5",
+                chars: [{char:"明",tone:"yangping",tone_zh:"陽"},{char:"月",tone:"ru",tone_zh:"入"},{char:"幾",tone:"shang",tone_zh:"上"},{char:"時",tone:"yangping",tone_zh:"陽"},{char:"有",tone:"shang",tone_zh:"上"},{char:"把",tone:"shang",tone_zh:"上"},{char:"酒",tone:"shang",tone_zh:"上"},{char:"問",tone:"qu",tone_zh:"去"},{char:"青",tone:"yinping",tone_zh:"陰"},{char:"天",tone:"yinping",tone_zh:"陰"}]
+            }
+        ];
+
+        // --- UTILITY FUNCTIONS ---
+        function changeTab(event, tabId) {
+            document.querySelectorAll('.tab-link').forEach(tab => {
+                tab.classList.remove('active-tab', 'text-blue-600', 'border-blue-600');
+                tab.classList.add('text-gray-500', 'hover:text-gray-700', 'border-transparent');
+            });
+            event.currentTarget.classList.add('active-tab', 'text-blue-600', 'border-blue-600');
+            event.currentTarget.classList.remove('text-gray-500', 'hover:text-gray-700', 'border-transparent');
+            
+            document.querySelectorAll('.tab-content').forEach(content => content.classList.add('hidden'));
+            document.getElementById(tabId).classList.remove('hidden');
+        }
+
+        // --- ANALYSIS TAB FUNCTIONS ---
+        function renderResultsList() {
+            const container = document.getElementById('results-list');
+            container.innerHTML = poems.map(poem => `
+                <div class="result-item border p-3 rounded-md cursor-pointer hover:bg-gray-100" data-id="${poem.id}">
+                    <h4 class="font-semibold">${poem.title}</h4>
+                    <p class="text-sm text-gray-500">${poem.author}</p>
+                </div>
+            `).join('');
+            
+            document.querySelectorAll('.result-item').forEach(item => {
+                item.addEventListener('click', () => {
+                    document.querySelectorAll('.result-item').forEach(i => i.classList.remove('selected', 'border-blue-500'));
+                    item.classList.add('selected', 'border-blue-500');
+                    renderAnalysis(item.dataset.id);
+                });
+            });
+        }
+
+        function renderAnalysis(poemId) {
+            const poem = poems.find(p => p.id == poemId);
+            const container = document.getElementById('analysis-container');
+            container.innerHTML = `
+                <h2 class="text-2xl font-bold mb-1">${poem.title}</h2>
+                <p class="text-md text-gray-500 mb-4">${poem.author}</p>
+                <div class="space-y-6 max-h-[80vh] overflow-y-auto pr-4">
+                    <div><h3 class="text-lg font-semibold mb-2">句式結構</h3><p class="p-3 bg-gray-100 rounded-md font-mono text-sm">${poem.structure}</p></div>
+                    <div><h3 class="text-lg font-semibold mb-2">數據總覽</h3><div class="overflow-x-auto"><table class="min-w-full divide-y divide-gray-200 text-sm"><thead class="bg-gray-50"><tr><th class="px-4 py-2 text-left font-medium text-gray-500">項目</th><th class="px-4 py-2 text-left font-medium text-gray-500">數據</th></tr></thead><tbody class="bg-white divide-y divide-gray-200">
+                        ${Object.entries(poem.stats).map(([key, value]) => `<tr><td class="px-4 py-2 font-medium">${key}</td><td class="px-4 py-2">${value}</td></tr>`).join('')}
+                    </tbody></table></div></div>
+                    <div><h3 class="text-lg font-semibold mb-2">句式字數統計</h3><div class="overflow-x-auto"><table class="min-w-full divide-y divide-gray-200 text-sm"><thead class="bg-gray-50"><tr>
+                        ${Object.keys(poem.sentenceLengthStats).map(key => `<th class="px-4 py-2 text-left font-medium text-gray-500">${key}</th>`).join('')}
+                    </tr></thead><tbody class="bg-white divide-y divide-gray-200"><tr>
+                        ${Object.values(poem.sentenceLengthStats).map(value => `<td class="px-4 py-2">${value}</td>`).join('')}
+                    </tr></tbody></table></div></div>
+                    <div><h3 class="text-lg font-semibold mb-2">句長分佈圖 (示例)</h3><div class="p-4 border rounded-lg bg-white"><svg width="100%" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg"><line x1="30" y1="170" x2="380" y2="170" stroke="#9ca3af"/><text x="50" y="185" font-size="12" fill="#6b7280">3字句</text><rect x="50" y="150" width="20" height="20" fill="#60a5fa"/><text x="110" y="185" font-size="12" fill="#6b7280">4字句</text><rect x="110" y="130" width="20" height="40" fill="#60a5fa"/><text x="170" y="185" font-size="12" fill="#6b7280">5字句</text><rect x="170" y="20" width="20" height="150" fill="#3b82f6"/><text x="230" y="185" font-size="12" fill="#6b7280">6字句</text><rect x="230" y="110" width="20" height="60" fill="#60a5fa"/></svg></div></div>
+                </div>
+            `;
+        }
+
+        // --- COMPARISON TAB FUNCTIONS ---
+        function renderComparison(poemId1, poemId2) {
+            const poem1 = poems.find(p => p.id == poemId1);
+            const poem2 = poems.find(p => p.id == poemId2);
+            const container = document.getElementById('comparison-container');
+
+            let matches = 0;
+            const minLength = Math.min(poem1.chars.length, poem2.chars.length);
+            for(let i = 0; i < minLength; i++) {
+                if (poem1.chars[i].tone === poem2.chars[i].tone) matches++;
+            }
+            const similarity = minLength > 0 ? ((matches / minLength) * 100).toFixed(0) : 0;
+
+            const createGrid = (poem, otherPoem) => `
+                <div>
+                    <h4 class="font-bold text-lg mb-3 text-center">${poem.author} - 《${poem.title}》</h4>
+                    <div class="flex flex-wrap gap-1 justify-center p-2 bg-gray-50 rounded-lg border">
+                        ${poem.chars.map((char, i) => `
+                            <div class="char-cell tone-${char.tone} ${otherPoem.chars[i] && char.tone === otherPoem.chars[i].tone ? 'match' : ''}" title="${char.char} - ${char.tone_zh}">
+                                <div class="char-char">${char.char}</div>
+                                <div class="char-tone">${char.tone_zh}</div>
+                            </div>`).join('')}
+                    </div>
+                </div>`;
+
+            container.innerHTML = `
+                <div class="text-center mb-6">
+                    <h3 class="text-lg font-medium">聲律相似度</h3>
+                    <p class="text-5xl font-bold text-blue-600">${similarity}%</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8">${createGrid(poem1, poem2)}${createGrid(poem2, poem1)}</div>`;
+        }
+        
+        // --- INITIALIZATION ---
+        document.addEventListener('DOMContentLoaded', () => {
+            const poemOptions = poems.map(p => `<option value="${p.id}">${p.author} - ${p.title}</option>`).join('');
+            document.getElementById('poem1-select').innerHTML = poemOptions;
+            document.getElementById('poem2-select').innerHTML = poemOptions;
+            document.getElementById('poem2-select').selectedIndex = 1;
+
+            renderResultsList();
+            renderAnalysis(0);
+            document.querySelector('.result-item[data-id="0"]').classList.add('selected', 'border-blue-500');
+            renderComparison(0, 1);
+            
+            document.getElementById('compare-btn').addEventListener('click', () => {
+                renderComparison(document.getElementById('poem1-select').value, document.getElementById('poem2-select').value);
+            });
+        });
+    </script>
+</body>
+</html>
