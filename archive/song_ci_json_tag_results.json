@@ -1,0 +1,5386 @@
+{
+  "summary": {
+    "total_poems": 6,
+    "total_unique_characters": 366,
+    "character_frequency": {
+      "望": 12,
+      "處": 14,
+      "雨": 8,
+      "收": 7,
+      "雲": 8,
+      "斷": 12,
+      "憑": 12,
+      "闌": 6,
+      "悄": 12,
+      "目": 8,
+      "送": 6,
+      "秋": 7,
+      "光": 7,
+      "晚": 7,
+      "景": 7,
+      "蕭": 6,
+      "疏": 6,
+      "堪": 8,
+      "動": 7,
+      "宋": 7,
+      "玉": 6,
+      "悲": 6,
+      "涼": 6,
+      "水": 12,
+      "風": 15,
+      "輕": 7,
+      "蘋": 6,
+      "花": 8,
+      "漸": 8,
+      "老": 6,
+      "月": 12,
+      "露": 7,
+      "冷": 7,
+      "梧": 6,
+      "葉": 6,
+      "飄": 6,
+      "黃": 6,
+      "遣": 6,
+      "情": 8,
+      "傷": 6,
+      "故": 6,
+      "人": 8,
+      "何": 13,
+      "在": 6,
+      "煙": 9,
+      "茫": 12,
+      "難": 12,
+      "忘": 7,
+      "文": 6,
+      "期": 7,
+      "酒": 7,
+      "會": 6,
+      "幾": 6,
+      "孤": 6,
+      "屢": 6,
+      "變": 6,
+      "星": 6,
+      "霜": 7,
+      "海": 7,
+      "關": 6,
+      "山": 8,
+      "遙": 6,
+      "未": 7,
+      "知": 8,
+      "是": 9,
+      "瀟": 6,
+      "湘": 6,
+      "念": 6,
+      "雙": 6,
+      "燕": 6,
+      "遠": 8,
+      "信": 6,
+      "指": 6,
+      "暮": 7,
+      "天": 7,
+      "空": 7,
+      "識": 8,
+      "歸": 7,
+      "航": 6,
+      "黯": 6,
+      "相": 8,
+      "鴻": 6,
+      "聲": 7,
+      "裡": 8,
+      "立": 7,
+      "盡": 8,
+      "斜": 7,
+      "陽": 6,
+      "覺": 1,
+      "芳": 2,
+      "郊": 1,
+      "明": 1,
+      "媚": 1,
+      "夜": 1,
+      "來": 2,
+      "膏": 1,
+      "一": 1,
+      "灑": 1,
+      "塵": 1,
+      "埃": 1,
+      "滿": 2,
+      "淺": 2,
+      "桃": 1,
+      "深": 2,
+      "杏": 1,
+      "染": 2,
+      "裁": 1,
+      "銀": 1,
+      "塘": 1,
+      "靜": 1,
+      "魚": 1,
+      "鱗": 1,
+      "簟": 1,
+      "展": 1,
+      "岫": 2,
+      "翠": 3,
+      "龜": 1,
+      "甲": 1,
+      "屏": 2,
+      "開": 2,
+      "殷": 1,
+      "晴": 1,
+      "雷": 1,
+      "中": 3,
+      "鼓": 1,
+      "吹": 2,
+      "遊": 3,
+      "遍": 1,
+      "蓬": 1,
+      "萊": 1,
+      "徘": 1,
+      "徊": 1,
+      "隼": 1,
+      "旟": 1,
+      "前": 4,
+      "後": 1,
+      "三": 2,
+      "千": 2,
+      "珠": 3,
+      "履": 1,
+      "十": 1,
+      "二": 1,
+      "金": 1,
+      "釵": 1,
+      "雅": 2,
+      "俗": 1,
+      "熙": 2,
+      "下": 1,
+      "車": 1,
+      "成": 1,
+      "宴": 1,
+      "春": 2,
+      "臺": 1,
+      "好": 1,
+      "雍": 1,
+      "容": 2,
+      "東": 2,
+      "妓": 1,
+      "女": 1,
+      "笑": 3,
+      "傲": 1,
+      "北": 1,
+      "尊": 2,
+      "罍": 1,
+      "且": 2,
+      "追": 1,
+      "陪": 1,
+      "鳳": 2,
+      "池": 1,
+      "去": 1,
+      "那": 1,
+      "更": 1,
+      "重": 2,
+      "小": 2,
+      "街": 1,
+      "巷": 2,
+      "爛": 1,
+      "館": 1,
+      "連": 2,
+      "醉": 1,
+      "瑤": 1,
+      "卮": 1,
+      "選": 1,
+      "得": 1,
+      "端": 1,
+      "麗": 1,
+      "冠": 1,
+      "絕": 1,
+      "吳": 1,
+      "姬": 1,
+      "絳": 1,
+      "脣": 1,
+      "歌": 1,
+      "蓮": 1,
+      "步": 1,
+      "穩": 2,
+      "舉": 1,
+      "措": 1,
+      "皆": 1,
+      "奇": 1,
+      "出": 1,
+      "幃": 1,
+      "倚": 1,
+      "態": 1,
+      "約": 1,
+      "素": 3,
+      "腰": 1,
+      "肢": 1,
+      "當": 1,
+      "時": 1,
+      "綺": 2,
+      "羅": 2,
+      "叢": 2,
+      "名": 1,
+      "雖": 1,
+      "久": 1,
+      "面": 1,
+      "遲": 1,
+      "見": 1,
+      "了": 1,
+      "萬": 1,
+      "柳": 1,
+      "比": 1,
+      "並": 1,
+      "不": 1,
+      "如": 1,
+      "伊": 1,
+      "同": 1,
+      "歡": 2,
+      "寸": 1,
+      "心": 1,
+      "暗": 1,
+      "許": 1,
+      "欲": 1,
+      "話": 1,
+      "別": 1,
+      "纖": 1,
+      "手": 1,
+      "攜": 2,
+      "結": 2,
+      "美": 1,
+      "才": 1,
+      "子": 1,
+      "合": 1,
+      "誤": 1,
+      "入": 1,
+      "平": 2,
+      "康": 1,
+      "畫": 1,
+      "檐": 1,
+      "箔": 1,
+      "微": 1,
+      "褰": 1,
+      "偶": 1,
+      "認": 1,
+      "舊": 2,
+      "嬋": 1,
+      "絹": 1,
+      "眉": 1,
+      "嬌": 1,
+      "橫": 2,
+      "綠": 1,
+      "鬢": 1,
+      "嚲": 1,
+      "濃": 1,
+      "憶": 1,
+      "牽": 1,
+      "粉": 1,
+      "牆": 1,
+      "曾": 1,
+      "恁": 1,
+      "窺": 1,
+      "年": 1,
+      "遷": 1,
+      "延": 1,
+      "珊": 1,
+      "瑚": 1,
+      "筵": 1,
+      "上": 1,
+      "親": 1,
+      "持": 1,
+      "犀": 1,
+      "管": 1,
+      "旋": 1,
+      "疊": 1,
+      "香": 2,
+      "牋": 1,
+      "要": 1,
+      "索": 1,
+      "新": 2,
+      "詞": 1,
+      "殢": 1,
+      "含": 1,
+      "按": 1,
+      "喉": 1,
+      "想": 1,
+      "意": 1,
+      "波": 1,
+      "臉": 1,
+      "增": 1,
+      "妍": 1,
+      "苦": 1,
+      "留": 2,
+      "衾": 1,
+      "鴛": 1,
+      "枕": 1,
+      "忍": 1,
+      "負": 1,
+      "良": 2,
+      "淡": 1,
+      "蕩": 1,
+      "商": 1,
+      "行": 1,
+      "歇": 1,
+      "野": 1,
+      "江": 1,
+      "助": 1,
+      "楚": 1,
+      "客": 1,
+      "冥": 1,
+      "搜": 1,
+      "濤": 1,
+      "漲": 1,
+      "紫": 1,
+      "巘": 1,
+      "清": 1,
+      "幽": 1,
+      "渚": 1,
+      "蘭": 1,
+      "謝": 1,
+      "汀": 1,
+      "樹": 1,
+      "紅": 1,
+      "愁": 1,
+      "儔": 1,
+      "西": 1,
+      "帽": 1,
+      "籬": 1,
+      "共": 1,
+      "酌": 1,
+      "低": 1,
+      "吟": 1,
+      "坐": 1,
+      "俱": 1,
+      "飲": 1,
+      "家": 1,
+      "流": 1,
+      "對": 1,
+      "殘": 1,
+      "暉": 1,
+      "登": 1,
+      "臨": 1,
+      "休": 1,
+      "歎": 1,
+      "賞": 1,
+      "令": 1,
+      "節": 1,
+      "酩": 1,
+      "酊": 1,
+      "方": 1,
+      "酬": 1,
+      "眼": 1,
+      "尤": 1,
+      "物": 1,
+      "琖": 1,
+      "憂": 1
+    }
+  },
+  "poems": [
+    {
+      "poem_number": 1,
+      "first_part": "望處雨收雲斷，憑闌悄悄，目送秋光。晚景蕭疏，堪動宋玉悲涼。水風輕、蘋花漸老，月露冷、梧葉飄黃。遣情傷。故人何在，煙水茫茫。難忘。文期酒會，幾孤風月，屢變星霜。海關山遙，未知何處是瀟湘。念雙燕、難憑遠信，指暮天、空識歸航。黯相望。斷鴻聲裡，立盡斜陽。",
+      "second_part": "漸覺芳郊明媚，夜來膏雨，一灑塵埃。滿目淺桃深杏，露染風裁。銀塘靜、魚鱗簟展，煙岫翠、龜甲屏開。殷晴雷。雲中鼓吹，遊遍蓬萊。  徘徊。隼旟前後，三千珠履，十二金釵。雅俗熙熙，下車成宴盡春臺。好雍容、東山妓女，堪笑傲、北海尊罍。且追陪。鳳池歸去，那更重來。",
+      "full_content": "望處雨收雲斷，憑闌悄悄，目送秋光。晚景蕭疏，堪動宋玉悲涼。水風輕、蘋花漸老，月露冷、梧葉飄黃。遣情傷。故人何在，煙水茫茫。難忘。文期酒會，幾孤風月，屢變星霜。海關山遙，未知何處是瀟湘。念雙燕、難憑遠信，指暮天、空識歸航。黯相望。斷鴻聲裡，立盡斜陽。漸覺芳郊明媚，夜來膏雨，一灑塵埃。滿目淺桃深杏，露染風裁。銀塘靜、魚鱗簟展，煙岫翠、龜甲屏開。殷晴雷。雲中鼓吹，遊遍蓬萊。  徘徊。隼旟前後，三千珠履，十二金釵。雅俗熙熙，下車成宴盡春臺。好雍容、東山妓女，堪笑傲、北海尊罍。且追陪。鳳池歸去，那更重來。",
+      "characters": [
+        "望",
+        "處",
+        "雨",
+        "收",
+        "雲",
+        "斷",
+        "憑",
+        "闌",
+        "悄",
+        "悄",
+        "目",
+        "送",
+        "秋",
+        "光",
+        "晚",
+        "景",
+        "蕭",
+        "疏",
+        "堪",
+        "動",
+        "宋",
+        "玉",
+        "悲",
+        "涼",
+        "水",
+        "風",
+        "輕",
+        "蘋",
+        "花",
+        "漸",
+        "老",
+        "月",
+        "露",
+        "冷",
+        "梧",
+        "葉",
+        "飄",
+        "黃",
+        "遣",
+        "情",
+        "傷",
+        "故",
+        "人",
+        "何",
+        "在",
+        "煙",
+        "水",
+        "茫",
+        "茫",
+        "難",
+        "忘",
+        "文",
+        "期",
+        "酒",
+        "會",
+        "幾",
+        "孤",
+        "風",
+        "月",
+        "屢",
+        "變",
+        "星",
+        "霜",
+        "海",
+        "關",
+        "山",
+        "遙",
+        "未",
+        "知",
+        "何",
+        "處",
+        "是",
+        "瀟",
+        "湘",
+        "念",
+        "雙",
+        "燕",
+        "難",
+        "憑",
+        "遠",
+        "信",
+        "指",
+        "暮",
+        "天",
+        "空",
+        "識",
+        "歸",
+        "航",
+        "黯",
+        "相",
+        "望",
+        "斷",
+        "鴻",
+        "聲",
+        "裡",
+        "立",
+        "盡",
+        "斜",
+        "陽",
+        "漸",
+        "覺",
+        "芳",
+        "郊",
+        "明",
+        "媚",
+        "夜",
+        "來",
+        "膏",
+        "雨",
+        "一",
+        "灑",
+        "塵",
+        "埃",
+        "滿",
+        "目",
+        "淺",
+        "桃",
+        "深",
+        "杏",
+        "露",
+        "染",
+        "風",
+        "裁",
+        "銀",
+        "塘",
+        "靜",
+        "魚",
+        "鱗",
+        "簟",
+        "展",
+        "煙",
+        "岫",
+        "翠",
+        "龜",
+        "甲",
+        "屏",
+        "開",
+        "殷",
+        "晴",
+        "雷",
+        "雲",
+        "中",
+        "鼓",
+        "吹",
+        "遊",
+        "遍",
+        "蓬",
+        "萊",
+        "徘",
+        "徊",
+        "隼",
+        "旟",
+        "前",
+        "後",
+        "三",
+        "千",
+        "珠",
+        "履",
+        "十",
+        "二",
+        "金",
+        "釵",
+        "雅",
+        "俗",
+        "熙",
+        "熙",
+        "下",
+        "車",
+        "成",
+        "宴",
+        "盡",
+        "春",
+        "臺",
+        "好",
+        "雍",
+        "容",
+        "東",
+        "山",
+        "妓",
+        "女",
+        "堪",
+        "笑",
+        "傲",
+        "北",
+        "海",
+        "尊",
+        "罍",
+        "且",
+        "追",
+        "陪",
+        "鳳",
+        "池",
+        "歸",
+        "去",
+        "那",
+        "更",
+        "重",
+        "來"
+      ],
+      "char_tag_mapping": [
+        {
+          "character": "望",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "處",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "雨",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "收",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "雲",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "斷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "憑",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "闌",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "悄",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "悄",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "目",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "送",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "秋",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "光",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "晚",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "景",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "蕭",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "疏",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "堪",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "動",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "宋",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "玉",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "悲",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "涼",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "水",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "風",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "輕",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "蘋",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "花",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "漸",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "老",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "月",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "露",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "冷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "梧",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "葉",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "飄",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "黃",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "遣",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "情",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "傷",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "故",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "人",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "何",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "在",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "煙",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "水",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "茫",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "茫",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "難",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "忘",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "文",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "期",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "酒",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "會",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "幾",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "孤",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "風",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "月",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "屢",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "變",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "星",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "霜",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "海",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "關",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "山",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "遙",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "未",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "知",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "何",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "處",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "是",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "瀟",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "湘",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "念",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "雙",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "燕",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "難",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "憑",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "遠",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "信",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "指",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "暮",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "天",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "空",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "識",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "歸",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "航",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "黯",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "相",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "望",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "斷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "鴻",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "聲",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "裡",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "立",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "盡",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "斜",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "陽",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "漸",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "覺",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "芳",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "郊",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "明",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "媚",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "夜",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "來",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "膏",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "雨",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "一",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "灑",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "塵",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "埃",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "滿",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "目",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "淺",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "桃",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "深",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "杏",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "露",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "染",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "風",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "裁",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "銀",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "塘",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "靜",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "魚",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "鱗",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "簟",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "展",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "煙",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "岫",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "翠",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "龜",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "甲",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "屏",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "開",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "殷",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "晴",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "雷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "雲",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "中",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "鼓",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "吹",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "遊",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "遍",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "蓬",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "萊",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "徘",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "徊",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "隼",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "旟",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "前",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "後",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "三",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "千",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "珠",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "履",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "十",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "二",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "金",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "釵",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "雅",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "俗",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "熙",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "熙",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "下",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "車",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "成",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "宴",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "盡",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "春",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "臺",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "好",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "雍",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "容",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "東",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "山",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "妓",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "女",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "堪",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "笑",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "傲",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "北",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "海",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "尊",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "罍",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "且",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "追",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "陪",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "鳳",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "池",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "歸",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "去",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "那",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "更",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "重",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "來",
+          "tag_name": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "poem_number": 2,
+      "first_part": "望處雨收雲斷，憑闌悄悄，目送秋光。晚景蕭疏，堪動宋玉悲涼。水風輕、蘋花漸老，月露冷、梧葉飄黃。遣情傷。故人何在，煙水茫茫。難忘。文期酒會，幾孤風月，屢變星霜。海關山遙，未知何處是瀟湘。念雙燕、難憑遠信，指暮天、空識歸航。黯相望。斷鴻聲裡，立盡斜陽。",
+      "second_part": "是處小街斜巷，爛遊花館，連醉瑤卮。選得芳容端麗，冠絕吳姬。絳脣輕、笑歌盡雅，蓮步穩、舉措皆奇。出屏幃。倚風情態，約素腰肢。  當時。綺羅叢裡，知名雖久，識面何遲。見了千花萬柳，比並不如伊。未同歡、寸心暗許，欲話別、纖手重攜。結前期。美人才子，合是相知。",
+      "full_content": "望處雨收雲斷，憑闌悄悄，目送秋光。晚景蕭疏，堪動宋玉悲涼。水風輕、蘋花漸老，月露冷、梧葉飄黃。遣情傷。故人何在，煙水茫茫。難忘。文期酒會，幾孤風月，屢變星霜。海關山遙，未知何處是瀟湘。念雙燕、難憑遠信，指暮天、空識歸航。黯相望。斷鴻聲裡，立盡斜陽。是處小街斜巷，爛遊花館，連醉瑤卮。選得芳容端麗，冠絕吳姬。絳脣輕、笑歌盡雅，蓮步穩、舉措皆奇。出屏幃。倚風情態，約素腰肢。  當時。綺羅叢裡，知名雖久，識面何遲。見了千花萬柳，比並不如伊。未同歡、寸心暗許，欲話別、纖手重攜。結前期。美人才子，合是相知。",
+      "characters": [
+        "望",
+        "處",
+        "雨",
+        "收",
+        "雲",
+        "斷",
+        "憑",
+        "闌",
+        "悄",
+        "悄",
+        "目",
+        "送",
+        "秋",
+        "光",
+        "晚",
+        "景",
+        "蕭",
+        "疏",
+        "堪",
+        "動",
+        "宋",
+        "玉",
+        "悲",
+        "涼",
+        "水",
+        "風",
+        "輕",
+        "蘋",
+        "花",
+        "漸",
+        "老",
+        "月",
+        "露",
+        "冷",
+        "梧",
+        "葉",
+        "飄",
+        "黃",
+        "遣",
+        "情",
+        "傷",
+        "故",
+        "人",
+        "何",
+        "在",
+        "煙",
+        "水",
+        "茫",
+        "茫",
+        "難",
+        "忘",
+        "文",
+        "期",
+        "酒",
+        "會",
+        "幾",
+        "孤",
+        "風",
+        "月",
+        "屢",
+        "變",
+        "星",
+        "霜",
+        "海",
+        "關",
+        "山",
+        "遙",
+        "未",
+        "知",
+        "何",
+        "處",
+        "是",
+        "瀟",
+        "湘",
+        "念",
+        "雙",
+        "燕",
+        "難",
+        "憑",
+        "遠",
+        "信",
+        "指",
+        "暮",
+        "天",
+        "空",
+        "識",
+        "歸",
+        "航",
+        "黯",
+        "相",
+        "望",
+        "斷",
+        "鴻",
+        "聲",
+        "裡",
+        "立",
+        "盡",
+        "斜",
+        "陽",
+        "是",
+        "處",
+        "小",
+        "街",
+        "斜",
+        "巷",
+        "爛",
+        "遊",
+        "花",
+        "館",
+        "連",
+        "醉",
+        "瑤",
+        "卮",
+        "選",
+        "得",
+        "芳",
+        "容",
+        "端",
+        "麗",
+        "冠",
+        "絕",
+        "吳",
+        "姬",
+        "絳",
+        "脣",
+        "輕",
+        "笑",
+        "歌",
+        "盡",
+        "雅",
+        "蓮",
+        "步",
+        "穩",
+        "舉",
+        "措",
+        "皆",
+        "奇",
+        "出",
+        "屏",
+        "幃",
+        "倚",
+        "風",
+        "情",
+        "態",
+        "約",
+        "素",
+        "腰",
+        "肢",
+        "當",
+        "時",
+        "綺",
+        "羅",
+        "叢",
+        "裡",
+        "知",
+        "名",
+        "雖",
+        "久",
+        "識",
+        "面",
+        "何",
+        "遲",
+        "見",
+        "了",
+        "千",
+        "花",
+        "萬",
+        "柳",
+        "比",
+        "並",
+        "不",
+        "如",
+        "伊",
+        "未",
+        "同",
+        "歡",
+        "寸",
+        "心",
+        "暗",
+        "許",
+        "欲",
+        "話",
+        "別",
+        "纖",
+        "手",
+        "重",
+        "攜",
+        "結",
+        "前",
+        "期",
+        "美",
+        "人",
+        "才",
+        "子",
+        "合",
+        "是",
+        "相",
+        "知"
+      ],
+      "char_tag_mapping": [
+        {
+          "character": "望",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "處",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "雨",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "收",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "雲",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "斷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "憑",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "闌",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "悄",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "悄",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "目",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "送",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "秋",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "光",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "晚",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "景",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "蕭",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "疏",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "堪",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "動",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "宋",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "玉",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "悲",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "涼",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "水",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "風",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "輕",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "蘋",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "花",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "漸",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "老",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "月",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "露",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "冷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "梧",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "葉",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "飄",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "黃",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "遣",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "情",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "傷",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "故",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "人",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "何",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "在",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "煙",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "水",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "茫",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "茫",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "難",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "忘",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "文",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "期",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "酒",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "會",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "幾",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "孤",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "風",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "月",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "屢",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "變",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "星",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "霜",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "海",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "關",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "山",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "遙",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "未",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "知",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "何",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "處",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "是",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "瀟",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "湘",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "念",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "雙",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "燕",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "難",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "憑",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "遠",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "信",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "指",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "暮",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "天",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "空",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "識",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "歸",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "航",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "黯",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "相",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "望",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "斷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "鴻",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "聲",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "裡",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "立",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "盡",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "斜",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "陽",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "是",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "處",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "小",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "街",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "斜",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "巷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "爛",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "遊",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "花",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "館",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "連",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "醉",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "瑤",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "卮",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "選",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "得",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "芳",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "容",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "端",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "麗",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "冠",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "絕",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "吳",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "姬",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "絳",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "脣",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "輕",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "笑",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "歌",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "盡",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "雅",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "蓮",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "步",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "穩",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "舉",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "措",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "皆",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "奇",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "出",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "屏",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "幃",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "倚",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "風",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "情",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "態",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "約",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "素",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "腰",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "肢",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "當",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "時",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "綺",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "羅",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "叢",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "裡",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "知",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "名",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "雖",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "久",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "識",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "面",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "何",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "遲",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "見",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "了",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "千",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "花",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "萬",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "柳",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "比",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "並",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "不",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "如",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "伊",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "未",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "同",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "歡",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "寸",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "心",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "暗",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "許",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "欲",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "話",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "別",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "纖",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "手",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "重",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "攜",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "結",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "前",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "期",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "美",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "人",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "才",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "子",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "合",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "是",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "相",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "知",
+          "tag_name": "Udef_YamPing"
+        }
+      ]
+    },
+    {
+      "poem_number": 3,
+      "first_part": "望處雨收雲斷，憑闌悄悄，目送秋光。晚景蕭疏，堪動宋玉悲涼。水風輕、蘋花漸老，月露冷、梧葉飄黃。遣情傷。故人何在，煙水茫茫。難忘。文期酒會，幾孤風月，屢變星霜。海關山遙，未知何處是瀟湘。念雙燕、難憑遠信，指暮天、空識歸航。黯相望。斷鴻聲裡，立盡斜陽。",
+      "second_part": "誤入平康小巷，畫檐深處，珠箔微褰。羅綺叢中，偶認舊識嬋絹。翠眉開、嬌橫遠岫，綠鬢嚲、濃染春煙。憶情牽。粉牆曾恁，窺宋三年。  遷延。珊瑚筵上，親持犀管，旋疊香牋。要索新詞，殢人含笑立尊前。按新聲、珠喉漸穩，想舊意、波臉增妍。苦留連。鳳衾鴛枕，忍負良天。",
+      "full_content": "望處雨收雲斷，憑闌悄悄，目送秋光。晚景蕭疏，堪動宋玉悲涼。水風輕、蘋花漸老，月露冷、梧葉飄黃。遣情傷。故人何在，煙水茫茫。難忘。文期酒會，幾孤風月，屢變星霜。海關山遙，未知何處是瀟湘。念雙燕、難憑遠信，指暮天、空識歸航。黯相望。斷鴻聲裡，立盡斜陽。誤入平康小巷，畫檐深處，珠箔微褰。羅綺叢中，偶認舊識嬋絹。翠眉開、嬌橫遠岫，綠鬢嚲、濃染春煙。憶情牽。粉牆曾恁，窺宋三年。  遷延。珊瑚筵上，親持犀管，旋疊香牋。要索新詞，殢人含笑立尊前。按新聲、珠喉漸穩，想舊意、波臉增妍。苦留連。鳳衾鴛枕，忍負良天。",
+      "characters": [
+        "望",
+        "處",
+        "雨",
+        "收",
+        "雲",
+        "斷",
+        "憑",
+        "闌",
+        "悄",
+        "悄",
+        "目",
+        "送",
+        "秋",
+        "光",
+        "晚",
+        "景",
+        "蕭",
+        "疏",
+        "堪",
+        "動",
+        "宋",
+        "玉",
+        "悲",
+        "涼",
+        "水",
+        "風",
+        "輕",
+        "蘋",
+        "花",
+        "漸",
+        "老",
+        "月",
+        "露",
+        "冷",
+        "梧",
+        "葉",
+        "飄",
+        "黃",
+        "遣",
+        "情",
+        "傷",
+        "故",
+        "人",
+        "何",
+        "在",
+        "煙",
+        "水",
+        "茫",
+        "茫",
+        "難",
+        "忘",
+        "文",
+        "期",
+        "酒",
+        "會",
+        "幾",
+        "孤",
+        "風",
+        "月",
+        "屢",
+        "變",
+        "星",
+        "霜",
+        "海",
+        "關",
+        "山",
+        "遙",
+        "未",
+        "知",
+        "何",
+        "處",
+        "是",
+        "瀟",
+        "湘",
+        "念",
+        "雙",
+        "燕",
+        "難",
+        "憑",
+        "遠",
+        "信",
+        "指",
+        "暮",
+        "天",
+        "空",
+        "識",
+        "歸",
+        "航",
+        "黯",
+        "相",
+        "望",
+        "斷",
+        "鴻",
+        "聲",
+        "裡",
+        "立",
+        "盡",
+        "斜",
+        "陽",
+        "誤",
+        "入",
+        "平",
+        "康",
+        "小",
+        "巷",
+        "畫",
+        "檐",
+        "深",
+        "處",
+        "珠",
+        "箔",
+        "微",
+        "褰",
+        "羅",
+        "綺",
+        "叢",
+        "中",
+        "偶",
+        "認",
+        "舊",
+        "識",
+        "嬋",
+        "絹",
+        "翠",
+        "眉",
+        "開",
+        "嬌",
+        "橫",
+        "遠",
+        "岫",
+        "綠",
+        "鬢",
+        "嚲",
+        "濃",
+        "染",
+        "春",
+        "煙",
+        "憶",
+        "情",
+        "牽",
+        "粉",
+        "牆",
+        "曾",
+        "恁",
+        "窺",
+        "宋",
+        "三",
+        "年",
+        "遷",
+        "延",
+        "珊",
+        "瑚",
+        "筵",
+        "上",
+        "親",
+        "持",
+        "犀",
+        "管",
+        "旋",
+        "疊",
+        "香",
+        "牋",
+        "要",
+        "索",
+        "新",
+        "詞",
+        "殢",
+        "人",
+        "含",
+        "笑",
+        "立",
+        "尊",
+        "前",
+        "按",
+        "新",
+        "聲",
+        "珠",
+        "喉",
+        "漸",
+        "穩",
+        "想",
+        "舊",
+        "意",
+        "波",
+        "臉",
+        "增",
+        "妍",
+        "苦",
+        "留",
+        "連",
+        "鳳",
+        "衾",
+        "鴛",
+        "枕",
+        "忍",
+        "負",
+        "良",
+        "天"
+      ],
+      "char_tag_mapping": [
+        {
+          "character": "望",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "處",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "雨",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "收",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "雲",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "斷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "憑",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "闌",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "悄",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "悄",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "目",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "送",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "秋",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "光",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "晚",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "景",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "蕭",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "疏",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "堪",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "動",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "宋",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "玉",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "悲",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "涼",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "水",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "風",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "輕",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "蘋",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "花",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "漸",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "老",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "月",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "露",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "冷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "梧",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "葉",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "飄",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "黃",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "遣",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "情",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "傷",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "故",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "人",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "何",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "在",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "煙",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "水",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "茫",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "茫",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "難",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "忘",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "文",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "期",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "酒",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "會",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "幾",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "孤",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "風",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "月",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "屢",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "變",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "星",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "霜",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "海",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "關",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "山",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "遙",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "未",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "知",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "何",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "處",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "是",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "瀟",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "湘",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "念",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "雙",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "燕",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "難",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "憑",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "遠",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "信",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "指",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "暮",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "天",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "空",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "識",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "歸",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "航",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "黯",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "相",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "望",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "斷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "鴻",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "聲",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "裡",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "立",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "盡",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "斜",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "陽",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "誤",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "入",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "平",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "康",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "小",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "巷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "畫",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "檐",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "深",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "處",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "珠",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "箔",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "微",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "褰",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "羅",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "綺",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "叢",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "中",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "偶",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "認",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "舊",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "識",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "嬋",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "絹",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "翠",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "眉",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "開",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "嬌",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "橫",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "遠",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "岫",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "綠",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "鬢",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "嚲",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "濃",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "染",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "春",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "煙",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "憶",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "情",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "牽",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "粉",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "牆",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "曾",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "恁",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "窺",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "宋",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "三",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "年",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "遷",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "延",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "珊",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "瑚",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "筵",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "上",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "親",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "持",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "犀",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "管",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "旋",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "疊",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "香",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "牋",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "要",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "索",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "新",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "詞",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "殢",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "人",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "含",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "笑",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "立",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "尊",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "前",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "按",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "新",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "聲",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "珠",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "喉",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "漸",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "穩",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "想",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "舊",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "意",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "波",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "臉",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "增",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "妍",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "苦",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "留",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "連",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "鳳",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "衾",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "鴛",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "枕",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "忍",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "負",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "良",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "天",
+          "tag_name": "Udef_YamPing"
+        }
+      ]
+    },
+    {
+      "poem_number": 4,
+      "first_part": "望處雨收雲斷，憑闌悄悄，目送秋光。晚景蕭疏，堪動宋玉悲涼。水風輕、蘋花漸老，月露冷、梧葉飄黃。遣情傷。故人何在，煙水茫茫。難忘。文期酒會，幾孤風月，屢變星霜。海關山遙，未知何處是瀟湘。念雙燕、難憑遠信，指暮天、空識歸航。黯相望。斷鴻聲裡，立盡斜陽。",
+      "second_part": "淡蕩素商行暮，遠空雨歇，平野煙收。滿目江山，堪助楚客冥搜。素光動、雲濤漲晚，紫翠冷、霜巘橫秋。景清幽。渚蘭香謝，汀樹紅愁。  良儔。西風吹帽，東籬攜酒，共結歡遊。淺酌低吟，坐中俱是飲家流。對殘暉、登臨休歎，賞令節、酩酊方酬。且相留。眼前尤物，琖裡忘憂。",
+      "full_content": "望處雨收雲斷，憑闌悄悄，目送秋光。晚景蕭疏，堪動宋玉悲涼。水風輕、蘋花漸老，月露冷、梧葉飄黃。遣情傷。故人何在，煙水茫茫。難忘。文期酒會，幾孤風月，屢變星霜。海關山遙，未知何處是瀟湘。念雙燕、難憑遠信，指暮天、空識歸航。黯相望。斷鴻聲裡，立盡斜陽。淡蕩素商行暮，遠空雨歇，平野煙收。滿目江山，堪助楚客冥搜。素光動、雲濤漲晚，紫翠冷、霜巘橫秋。景清幽。渚蘭香謝，汀樹紅愁。  良儔。西風吹帽，東籬攜酒，共結歡遊。淺酌低吟，坐中俱是飲家流。對殘暉、登臨休歎，賞令節、酩酊方酬。且相留。眼前尤物，琖裡忘憂。",
+      "characters": [
+        "望",
+        "處",
+        "雨",
+        "收",
+        "雲",
+        "斷",
+        "憑",
+        "闌",
+        "悄",
+        "悄",
+        "目",
+        "送",
+        "秋",
+        "光",
+        "晚",
+        "景",
+        "蕭",
+        "疏",
+        "堪",
+        "動",
+        "宋",
+        "玉",
+        "悲",
+        "涼",
+        "水",
+        "風",
+        "輕",
+        "蘋",
+        "花",
+        "漸",
+        "老",
+        "月",
+        "露",
+        "冷",
+        "梧",
+        "葉",
+        "飄",
+        "黃",
+        "遣",
+        "情",
+        "傷",
+        "故",
+        "人",
+        "何",
+        "在",
+        "煙",
+        "水",
+        "茫",
+        "茫",
+        "難",
+        "忘",
+        "文",
+        "期",
+        "酒",
+        "會",
+        "幾",
+        "孤",
+        "風",
+        "月",
+        "屢",
+        "變",
+        "星",
+        "霜",
+        "海",
+        "關",
+        "山",
+        "遙",
+        "未",
+        "知",
+        "何",
+        "處",
+        "是",
+        "瀟",
+        "湘",
+        "念",
+        "雙",
+        "燕",
+        "難",
+        "憑",
+        "遠",
+        "信",
+        "指",
+        "暮",
+        "天",
+        "空",
+        "識",
+        "歸",
+        "航",
+        "黯",
+        "相",
+        "望",
+        "斷",
+        "鴻",
+        "聲",
+        "裡",
+        "立",
+        "盡",
+        "斜",
+        "陽",
+        "淡",
+        "蕩",
+        "素",
+        "商",
+        "行",
+        "暮",
+        "遠",
+        "空",
+        "雨",
+        "歇",
+        "平",
+        "野",
+        "煙",
+        "收",
+        "滿",
+        "目",
+        "江",
+        "山",
+        "堪",
+        "助",
+        "楚",
+        "客",
+        "冥",
+        "搜",
+        "素",
+        "光",
+        "動",
+        "雲",
+        "濤",
+        "漲",
+        "晚",
+        "紫",
+        "翠",
+        "冷",
+        "霜",
+        "巘",
+        "橫",
+        "秋",
+        "景",
+        "清",
+        "幽",
+        "渚",
+        "蘭",
+        "香",
+        "謝",
+        "汀",
+        "樹",
+        "紅",
+        "愁",
+        "良",
+        "儔",
+        "西",
+        "風",
+        "吹",
+        "帽",
+        "東",
+        "籬",
+        "攜",
+        "酒",
+        "共",
+        "結",
+        "歡",
+        "遊",
+        "淺",
+        "酌",
+        "低",
+        "吟",
+        "坐",
+        "中",
+        "俱",
+        "是",
+        "飲",
+        "家",
+        "流",
+        "對",
+        "殘",
+        "暉",
+        "登",
+        "臨",
+        "休",
+        "歎",
+        "賞",
+        "令",
+        "節",
+        "酩",
+        "酊",
+        "方",
+        "酬",
+        "且",
+        "相",
+        "留",
+        "眼",
+        "前",
+        "尤",
+        "物",
+        "琖",
+        "裡",
+        "忘",
+        "憂"
+      ],
+      "char_tag_mapping": [
+        {
+          "character": "望",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "處",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "雨",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "收",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "雲",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "斷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "憑",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "闌",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "悄",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "悄",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "目",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "送",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "秋",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "光",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "晚",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "景",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "蕭",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "疏",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "堪",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "動",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "宋",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "玉",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "悲",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "涼",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "水",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "風",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "輕",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "蘋",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "花",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "漸",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "老",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "月",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "露",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "冷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "梧",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "葉",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "飄",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "黃",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "遣",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "情",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "傷",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "故",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "人",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "何",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "在",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "煙",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "水",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "茫",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "茫",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "難",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "忘",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "文",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "期",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "酒",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "會",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "幾",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "孤",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "風",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "月",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "屢",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "變",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "星",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "霜",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "海",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "關",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "山",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "遙",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "未",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "知",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "何",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "處",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "是",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "瀟",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "湘",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "念",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "雙",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "燕",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "難",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "憑",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "遠",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "信",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "指",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "暮",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "天",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "空",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "識",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "歸",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "航",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "黯",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "相",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "望",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "斷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "鴻",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "聲",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "裡",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "立",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "盡",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "斜",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "陽",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "淡",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "蕩",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "素",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "商",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "行",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "暮",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "遠",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "空",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "雨",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "歇",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "平",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "野",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "煙",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "收",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "滿",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "目",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "江",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "山",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "堪",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "助",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "楚",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "客",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "冥",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "搜",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "素",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "光",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "動",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "雲",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "濤",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "漲",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "晚",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "紫",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "翠",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "冷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "霜",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "巘",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "橫",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "秋",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "景",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "清",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "幽",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "渚",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "蘭",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "香",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "謝",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "汀",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "樹",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "紅",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "愁",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "良",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "儔",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "西",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "風",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "吹",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "帽",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "東",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "籬",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "攜",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "酒",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "共",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "結",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "歡",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "遊",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "淺",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "酌",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "低",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "吟",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "坐",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "中",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "俱",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "是",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "飲",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "家",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "流",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "對",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "殘",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "暉",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "登",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "臨",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "休",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "歎",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "賞",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "令",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "節",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "酩",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "酊",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "方",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "酬",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "且",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "相",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "留",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "眼",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "前",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "尤",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "物",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "琖",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "裡",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "忘",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "憂",
+          "tag_name": "Udef_YamPing"
+        }
+      ]
+    },
+    {
+      "poem_number": 5,
+      "first_part": "望處雨收雲斷，憑闌悄悄，目送秋光。晚景蕭疏，堪動宋玉悲涼。水風輕、蘋花漸老，月露冷、梧葉飄黃。遣情傷。故人何在，煙水茫茫。難忘。文期酒會，幾孤風月，屢變星霜。海關山遙，未知何處是瀟湘。念雙燕、難憑遠信，指暮天、空識歸航。黯相望。斷鴻聲裡，立盡斜陽。",
+      "second_part": "",
+      "full_content": "望處雨收雲斷，憑闌悄悄，目送秋光。晚景蕭疏，堪動宋玉悲涼。水風輕、蘋花漸老，月露冷、梧葉飄黃。遣情傷。故人何在，煙水茫茫。難忘。文期酒會，幾孤風月，屢變星霜。海關山遙，未知何處是瀟湘。念雙燕、難憑遠信，指暮天、空識歸航。黯相望。斷鴻聲裡，立盡斜陽。",
+      "characters": [
+        "望",
+        "處",
+        "雨",
+        "收",
+        "雲",
+        "斷",
+        "憑",
+        "闌",
+        "悄",
+        "悄",
+        "目",
+        "送",
+        "秋",
+        "光",
+        "晚",
+        "景",
+        "蕭",
+        "疏",
+        "堪",
+        "動",
+        "宋",
+        "玉",
+        "悲",
+        "涼",
+        "水",
+        "風",
+        "輕",
+        "蘋",
+        "花",
+        "漸",
+        "老",
+        "月",
+        "露",
+        "冷",
+        "梧",
+        "葉",
+        "飄",
+        "黃",
+        "遣",
+        "情",
+        "傷",
+        "故",
+        "人",
+        "何",
+        "在",
+        "煙",
+        "水",
+        "茫",
+        "茫",
+        "難",
+        "忘",
+        "文",
+        "期",
+        "酒",
+        "會",
+        "幾",
+        "孤",
+        "風",
+        "月",
+        "屢",
+        "變",
+        "星",
+        "霜",
+        "海",
+        "關",
+        "山",
+        "遙",
+        "未",
+        "知",
+        "何",
+        "處",
+        "是",
+        "瀟",
+        "湘",
+        "念",
+        "雙",
+        "燕",
+        "難",
+        "憑",
+        "遠",
+        "信",
+        "指",
+        "暮",
+        "天",
+        "空",
+        "識",
+        "歸",
+        "航",
+        "黯",
+        "相",
+        "望",
+        "斷",
+        "鴻",
+        "聲",
+        "裡",
+        "立",
+        "盡",
+        "斜",
+        "陽"
+      ],
+      "char_tag_mapping": [
+        {
+          "character": "望",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "處",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "雨",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "收",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "雲",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "斷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "憑",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "闌",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "悄",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "悄",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "目",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "送",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "秋",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "光",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "晚",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "景",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "蕭",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "疏",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "堪",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "動",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "宋",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "玉",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "悲",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "涼",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "水",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "風",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "輕",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "蘋",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "花",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "漸",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "老",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "月",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "露",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "冷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "梧",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "葉",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "飄",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "黃",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "遣",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "情",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "傷",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "故",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "人",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "何",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "在",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "煙",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "水",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "茫",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "茫",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "難",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "忘",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "文",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "期",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "酒",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "會",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "幾",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "孤",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "風",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "月",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "屢",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "變",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "星",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "霜",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "海",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "關",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "山",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "遙",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "未",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "知",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "何",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "處",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "是",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "瀟",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "湘",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "念",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "雙",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "燕",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "難",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "憑",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "遠",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "信",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "指",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "暮",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "天",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "空",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "識",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "歸",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "航",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "黯",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "相",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "望",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "斷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "鴻",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "聲",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "裡",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "立",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "盡",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "斜",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "陽",
+          "tag_name": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "poem_number": 6,
+      "first_part": "望處雨收雲斷，憑闌悄悄，目送秋光。晚景蕭疏，堪動宋玉悲涼。水風輕、蘋花漸老，月露冷、梧葉飄黃。遣情傷。故人何在，煙水茫茫。難忘。文期酒會，幾孤風月，屢變星霜。海關山遙，未知何處是瀟湘。念雙燕、難憑遠信，指暮天、空識歸航。黯相望。斷鴻聲裡，立盡斜陽。",
+      "second_part": "",
+      "full_content": "望處雨收雲斷，憑闌悄悄，目送秋光。晚景蕭疏，堪動宋玉悲涼。水風輕、蘋花漸老，月露冷、梧葉飄黃。遣情傷。故人何在，煙水茫茫。難忘。文期酒會，幾孤風月，屢變星霜。海關山遙，未知何處是瀟湘。念雙燕、難憑遠信，指暮天、空識歸航。黯相望。斷鴻聲裡，立盡斜陽。",
+      "characters": [
+        "望",
+        "處",
+        "雨",
+        "收",
+        "雲",
+        "斷",
+        "憑",
+        "闌",
+        "悄",
+        "悄",
+        "目",
+        "送",
+        "秋",
+        "光",
+        "晚",
+        "景",
+        "蕭",
+        "疏",
+        "堪",
+        "動",
+        "宋",
+        "玉",
+        "悲",
+        "涼",
+        "水",
+        "風",
+        "輕",
+        "蘋",
+        "花",
+        "漸",
+        "老",
+        "月",
+        "露",
+        "冷",
+        "梧",
+        "葉",
+        "飄",
+        "黃",
+        "遣",
+        "情",
+        "傷",
+        "故",
+        "人",
+        "何",
+        "在",
+        "煙",
+        "水",
+        "茫",
+        "茫",
+        "難",
+        "忘",
+        "文",
+        "期",
+        "酒",
+        "會",
+        "幾",
+        "孤",
+        "風",
+        "月",
+        "屢",
+        "變",
+        "星",
+        "霜",
+        "海",
+        "關",
+        "山",
+        "遙",
+        "未",
+        "知",
+        "何",
+        "處",
+        "是",
+        "瀟",
+        "湘",
+        "念",
+        "雙",
+        "燕",
+        "難",
+        "憑",
+        "遠",
+        "信",
+        "指",
+        "暮",
+        "天",
+        "空",
+        "識",
+        "歸",
+        "航",
+        "黯",
+        "相",
+        "望",
+        "斷",
+        "鴻",
+        "聲",
+        "裡",
+        "立",
+        "盡",
+        "斜",
+        "陽"
+      ],
+      "char_tag_mapping": [
+        {
+          "character": "望",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "處",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "雨",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "收",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "雲",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "斷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "憑",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "闌",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "悄",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "悄",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "目",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "送",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "秋",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "光",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "晚",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "景",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "蕭",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "疏",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "堪",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "動",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "宋",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "玉",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "悲",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "涼",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "水",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "風",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "輕",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "蘋",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "花",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "漸",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "老",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "月",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "露",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "冷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "梧",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "葉",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "飄",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "黃",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "遣",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "情",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "傷",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "故",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "人",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "何",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "在",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "煙",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "水",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "茫",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "茫",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "難",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "忘",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "文",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "期",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "酒",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "會",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "幾",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "孤",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "風",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "月",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "屢",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "變",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "星",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "霜",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "海",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "關",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "山",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "遙",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "未",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "知",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "何",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "處",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "是",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "瀟",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "湘",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "念",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "雙",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "燕",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "難",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "憑",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "遠",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "信",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "指",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "暮",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "天",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "空",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "識",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "歸",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "航",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "黯",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "相",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "望",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "斷",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "鴻",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "聲",
+          "tag_name": "Udef_YamPing"
+        },
+        {
+          "character": "裡",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "立",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "盡",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "斜",
+          "tag_name": "UNKNOWN"
+        },
+        {
+          "character": "陽",
+          "tag_name": "UNKNOWN"
+        }
+      ]
+    }
+  ]
+}
